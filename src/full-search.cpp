@@ -226,8 +226,8 @@ void print_chain(const uint32_t *chain, const uint32_t chain_size) {
     }
     printf(" = %s", std::bitset<N>(chain[i]).to_string().c_str());
     uint8_t is_target = 0;
-    for (uint32_t i = 0; i < NUM_TARGETS; i++) {
-      if (chain[i] == TARGETS[i]) {
+    for (uint32_t t = 0; t < NUM_TARGETS; t++) {
+      if (chain[i] == TARGETS[t]) {
         is_target = 1;
         break;
       }
